@@ -37,15 +37,3 @@ print("xexxe")
 # META   "language": "python",
 # META   "language_group": "synapse_pyspark"
 # META }
-
-# CELL ********************
-
-df = spark.createDataFrame([(1, "a"), (2, "b")], ["id", "val"])
-df.show()
-
-# METADATA ********************
-
-# META {
-# META   "language": "python",
-# META   "language_group": "synapse_pyspark"
-# META }
