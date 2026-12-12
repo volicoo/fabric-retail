@@ -29,7 +29,6 @@ print("xexxe")
 print("xexxe")
 # edited in our github, xexexe
 
-# METADATA ********************
 
 # METADATA ********************
 
@@ -71,3 +70,4 @@ print("People are annoying.")
 # META   "language": "python",
 # META   "language_group": "synapse_pyspark"
 # META }
+
